@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:09:57.159Z",
+  "lastUpdated": "2026-11-30T16:50:34.731Z",
   "events": [
     {
       "id": "fb-196206901787809",
@@ -4318,11 +4318,11 @@
       "lat": 46.7834304,
       "lon": 17.1950845,
       "weather": {
-        "tempMax": 1.6,
-        "tempMin": -3,
-        "precipProbability": 5,
-        "windSpeed": 5,
-        "windDirection": 230
+        "tempMax": 2.1,
+        "tempMin": -2.7,
+        "precipProbability": 0,
+        "windSpeed": 8.9,
+        "windDirection": 347
       }
     },
     {
@@ -4512,7 +4512,7 @@
     },
     {
       "id": "fb-1703167851379518",
-      "title": "Makarska Sup 2027- Adria + Zrmanja-Kanyon és vízés EXTRA 9.0",
+      "title": "Makarska Sup 2027- Adria + Zrmanja-Kanyon és vízés EXTRA 1.5 nap 9.0",
       "organizerId": "sup-the-lifestyle",
       "organizerName": "SUP the Lifestyle",
       "organizerUrl": "https://www.facebook.com/SUPtheLifestyle",
