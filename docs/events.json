@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T16:50:34.731Z",
+  "lastUpdated": "2026-12-01T23:44:43.821Z",
   "events": [
     {
       "id": "fb-196206901787809",
@@ -4318,11 +4318,11 @@
       "lat": 46.7834304,
       "lon": 17.1950845,
       "weather": {
-        "tempMax": 2.1,
-        "tempMin": -2.7,
-        "precipProbability": 0,
-        "windSpeed": 8.9,
-        "windDirection": 347
+        "tempMax": 1.2,
+        "tempMin": -2.1,
+        "precipProbability": 4,
+        "windSpeed": 9.4,
+        "windDirection": 352
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-30T16:50:34.455Z",
+  "scrapedAt": "2026-12-01T23:44:43.489Z",
   "events": [
     {
       "id": "fb-2544829089329023",
@@ -500,7 +500,7 @@
       "organizerName": "Tihany Sport és Szabadidő",
       "organizerUrl": "https://www.facebook.com/tihanysport",
       "rawWhen": "2027. január 9., szombat, 8:00 CET",
-      "assumeUpcoming": true,
+      "assumeUpcoming": false,
       "location": "Major utca 58, Tihany 8237, Magyarország",
       "url": "https://www.facebook.com/events/1299764965125449/",
       "source": "facebook"
@@ -512,7 +512,7 @@
       "organizerName": "Tihany Sport és Szabadidő",
       "organizerUrl": "https://www.facebook.com/tihanysport",
       "rawWhen": "2027. szeptember 25., szombat, 8:00–16:00 CEST",
-      "assumeUpcoming": true,
+      "assumeUpcoming": false,
       "location": "Kotyogós Kávéterasz, Major utca, Tihany 8237, Magyarország",
       "url": "https://www.facebook.com/events/1066765649750984/",
       "source": "facebook"
@@ -981,7 +981,7 @@
       "organizerUrl": "https://funrafting.hu/tudatosturazo/sup-tura-magyarorszag",
       "rawWhen": "2026.12.04 (p)",
       "location": "Budapest, XXII. ker.",
-      "available": true,
+      "available": false,
       "url": "https://funrafting.hu/kajak-oktatas-uszoda#2026.12.04",
       "source": "funrafting"
     },
@@ -1286,99 +1286,15 @@
       "source": "facebook"
     },
     {
-      "id": "fb-3410552679114745",
-      "title": "Ráckevei SUP túra vadregényes lagúna látogatással",
+      "id": "fb-2142987266336366",
+      "title": "Jógás - Falmászós Férfikör",
       "organizerId": "superyogi",
       "organizerName": "SuperYogi",
       "organizerUrl": "https://www.facebook.com/jules.toth",
-      "rawWhen": "2026. július 10., péntek, 10:00–15:00 CEST",
+      "rawWhen": "2026. december 18., péntek, 19:00–23:00 CET",
       "assumeUpcoming": false,
-      "location": "Nyírfa utca 16, Ráckeve 2300, Magyarország",
-      "url": "https://www.facebook.com/events/3410552679114745/",
-      "source": "facebook"
-    },
-    {
-      "id": "fb-880857577792005",
-      "title": "SUP STRAND PIKNIK SUMMER PARTY",
-      "organizerId": "superyogi",
-      "organizerName": "SuperYogi",
-      "organizerUrl": "https://www.facebook.com/jules.toth",
-      "rawWhen": "2026. június 27., szombat, 10:00–17:00 CEST",
-      "assumeUpcoming": false,
-      "location": "Egy csodás strand és kemping a Kis-Duna partján, Ráckevén. Várunk mindenkit nagy szeretettel!",
-      "url": "https://www.facebook.com/events/880857577792005/",
-      "source": "facebook"
-    },
-    {
-      "id": "fb-2340085066527055",
-      "title": "Bilinguál Munka utáni SUP túra Budapesten Halas Gusztitól",
-      "organizerId": "superyogi",
-      "organizerName": "SuperYogi",
-      "organizerUrl": "https://www.facebook.com/jules.toth",
-      "rawWhen": "2026. június 11., csütörtök, 17:00–20:00 CEST",
-      "assumeUpcoming": false,
-      "location": "Gusztinál a legjobb a hekk!",
-      "url": "https://www.facebook.com/events/2340085066527055/",
-      "source": "facebook"
-    },
-    {
-      "id": "fb-1997733307770210",
-      "title": "Ráckevei SUP túra vadregényes lagúna látogatással",
-      "organizerId": "superyogi",
-      "organizerName": "SuperYogi",
-      "organizerUrl": "https://www.facebook.com/jules.toth",
-      "rawWhen": "2026. június 7., vasárnap, 10:00–15:00 CEST",
-      "assumeUpcoming": false,
-      "location": "Nyírfa utca 16, Ráckeve 2300, Magyarország",
-      "url": "https://www.facebook.com/events/1997733307770210/",
-      "source": "facebook"
-    },
-    {
-      "id": "fb-2045282726023537",
-      "title": "Ráckevei SUP túra vadregényes lagúna látogatással",
-      "organizerId": "superyogi",
-      "organizerName": "SuperYogi",
-      "organizerUrl": "https://www.facebook.com/jules.toth",
-      "rawWhen": "2026. május 25., hétfő, 10:00–17:00 CEST",
-      "assumeUpcoming": false,
-      "location": "Nyírfa utca 16, Ráckeve 2300, Magyarország",
-      "url": "https://www.facebook.com/events/2045282726023537/",
-      "source": "facebook"
-    },
-    {
-      "id": "fb-1855136408503023",
-      "title": "Teknősnéző bilingual SUP vadregényes Balabán Túra",
-      "organizerId": "superyogi",
-      "organizerName": "SuperYogi",
-      "organizerUrl": "https://www.facebook.com/jules.toth",
-      "rawWhen": "2026. május 23., szombat, 11:00–16:00 CEST",
-      "assumeUpcoming": false,
-      "location": "Egy csodás strand és kemping a Kis-Duna partján, Ráckevén. Várunk mindenkit nagy szeretettel!",
-      "url": "https://www.facebook.com/events/1855136408503023/",
-      "source": "facebook"
-    },
-    {
-      "id": "fb-1469022158305764",
-      "title": "Teknősnéző bilingual SUP vadregényes Balabán Túra",
-      "organizerId": "superyogi",
-      "organizerName": "SuperYogi",
-      "organizerUrl": "https://www.facebook.com/jules.toth",
-      "rawWhen": "2026. május 23., szombat, 11:00–16:00 CEST",
-      "assumeUpcoming": false,
-      "location": "Egy csodás strand és kemping a Kis-Duna partján, Ráckevén. Várunk mindenkit nagy szeretettel!",
-      "url": "https://www.facebook.com/events/1469022158305764/",
-      "source": "facebook"
-    },
-    {
-      "id": "fb-959613836671768",
-      "title": "Teknősnéző bilingual SUP vadregényes Balabán Túra",
-      "organizerId": "superyogi",
-      "organizerName": "SuperYogi",
-      "organizerUrl": "https://www.facebook.com/jules.toth",
-      "rawWhen": "2026. május 1., péntek, 11:30–16:30 CEST",
-      "assumeUpcoming": false,
-      "location": "Egy csodás strand és kemping a Kis-Duna partján, Ráckevén. Várunk mindenkit nagy szeretettel!",
-      "url": "https://www.facebook.com/events/959613836671768/",
+      "location": "Artkartell Projectspace, Budapest 1033, Magyarország",
+      "url": "https://www.facebook.com/events/2142987266336366/",
       "source": "facebook"
     },
     {
