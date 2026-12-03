@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T23:44:43.821Z",
+  "lastUpdated": "2026-12-03T04:53:50.099Z",
   "events": [
     {
       "id": "fb-196206901787809",
@@ -4318,11 +4318,11 @@
       "lat": 46.7834304,
       "lon": 17.1950845,
       "weather": {
-        "tempMax": 1.2,
-        "tempMin": -2.1,
-        "precipProbability": 4,
-        "windSpeed": 9.4,
-        "windDirection": 352
+        "tempMax": 1.7,
+        "tempMin": -1.5,
+        "precipProbability": 0,
+        "windSpeed": 15.5,
+        "windDirection": 351
       }
     },
     {
@@ -4528,6 +4528,23 @@
       "lon": 17.020242
     },
     {
+      "id": "fb-2354490062011089",
+      "title": "Hike & SUP túra az Imotski tavaknál",
+      "organizerId": "sup-budapest",
+      "organizerName": "SUP Budapest",
+      "organizerUrl": "https://www.facebook.com/supbudapest",
+      "dateISO": "2027-06-03",
+      "timeText": "08:00",
+      "endDateISO": "2027-06-06",
+      "endTimeText": "20:00",
+      "rawWhen": "2027. jún. 3., 8:00 – 2027. jún. 6., 20:00 CEST",
+      "location": "Római part 29, Budapest 1031, Magyarország",
+      "url": "https://www.facebook.com/events/2354490062011089/",
+      "source": "facebook",
+      "lat": 47.5711734,
+      "lon": 19.064441
+    },
+    {
       "id": "fb-29235311546124151",
       "title": "SUP & Rafting weekend Croatia",
       "organizerId": "sup-budapest",
@@ -4628,6 +4645,23 @@
       "source": "facebook",
       "lat": 47.5347939,
       "lon": 13.5988875
+    },
+    {
+      "id": "fb-953926570990878",
+      "title": "Alpesi Kalandtúra a svájci-olasz határvidéken: SUP, rafting, kanyonig",
+      "organizerId": "sup-budapest",
+      "organizerName": "SUP Budapest",
+      "organizerUrl": "https://www.facebook.com/supbudapest",
+      "dateISO": "2027-08-05",
+      "timeText": "07:00",
+      "endDateISO": "2027-08-08",
+      "endTimeText": "19:00",
+      "rawWhen": "2027. aug. 5., 7:00 – 2027. aug. 8., 19:00 CEST",
+      "location": "Római part 29, Budapest 1031, Magyarország",
+      "url": "https://www.facebook.com/events/953926570990878/",
+      "source": "facebook",
+      "lat": 47.5711734,
+      "lon": 19.064441
     },
     {
       "id": "fb-1595565674934341",

@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-01T23:44:43.489Z",
+  "scrapedAt": "2026-12-03T04:53:49.665Z",
   "events": [
     {
       "id": "fb-2544829089329023",
@@ -314,6 +314,18 @@
       "source": "facebook"
     },
     {
+      "id": "fb-2354490062011089",
+      "title": "Hike & SUP túra az Imotski tavaknál",
+      "organizerId": "sup-budapest",
+      "organizerName": "SUP Budapest",
+      "organizerUrl": "https://www.facebook.com/supbudapest",
+      "rawWhen": "2027. jún. 3., 8:00 – 2027. jún. 6., 20:00 CEST",
+      "assumeUpcoming": true,
+      "location": "Római part 29, Budapest 1031, Magyarország",
+      "url": "https://www.facebook.com/events/2354490062011089/",
+      "source": "facebook"
+    },
+    {
       "id": "fb-29235311546124151",
       "title": "SUP & Rafting weekend Croatia",
       "organizerId": "sup-budapest",
@@ -347,6 +359,18 @@
       "assumeUpcoming": true,
       "location": "Római part 29, Budapest 1031, Magyarország",
       "url": "https://www.facebook.com/events/1188335867187975/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-953926570990878",
+      "title": "Alpesi Kalandtúra a svájci-olasz határvidéken: SUP, rafting, kanyonig",
+      "organizerId": "sup-budapest",
+      "organizerName": "SUP Budapest",
+      "organizerUrl": "https://www.facebook.com/supbudapest",
+      "rawWhen": "2027. aug. 5., 7:00 – 2027. aug. 8., 19:00 CEST",
+      "assumeUpcoming": true,
+      "location": "Római part 29, Budapest 1031, Magyarország",
+      "url": "https://www.facebook.com/events/953926570990878/",
       "source": "facebook"
     },
     {
@@ -500,7 +524,7 @@
       "organizerName": "Tihany Sport és Szabadidő",
       "organizerUrl": "https://www.facebook.com/tihanysport",
       "rawWhen": "2027. január 9., szombat, 8:00 CET",
-      "assumeUpcoming": false,
+      "assumeUpcoming": true,
       "location": "Major utca 58, Tihany 8237, Magyarország",
       "url": "https://www.facebook.com/events/1299764965125449/",
       "source": "facebook"
@@ -512,7 +536,7 @@
       "organizerName": "Tihany Sport és Szabadidő",
       "organizerUrl": "https://www.facebook.com/tihanysport",
       "rawWhen": "2027. szeptember 25., szombat, 8:00–16:00 CEST",
-      "assumeUpcoming": false,
+      "assumeUpcoming": true,
       "location": "Kotyogós Kávéterasz, Major utca, Tihany 8237, Magyarország",
       "url": "https://www.facebook.com/events/1066765649750984/",
       "source": "facebook"
