@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T05:55:56.038Z",
+  "scrapedAt": "2026-12-05T14:14:38.087Z",
   "events": [
     {
       "id": "fb-2544829089329023",
@@ -842,18 +842,6 @@
       "source": "facebook"
     },
     {
-      "id": "fb-4509038596003307",
-      "title": "Hévíz-patak tündérrózsák - evezés 20 fokos meleg vízen",
-      "organizerId": "eventus-vizitura",
-      "organizerName": "Eventus vízitúra",
-      "organizerUrl": "https://www.facebook.com/kenuklub.hu",
-      "rawWhen": "2026. december 5., szombat, 10:00–15:00 CET",
-      "assumeUpcoming": false,
-      "location": "Castrum, Hévíz 8380, Magyarország",
-      "url": "https://www.facebook.com/events/4509038596003307/",
-      "source": "facebook"
-    },
-    {
       "id": "fb-1081044484530979",
       "title": "Hévíz-patak tündérrózsák - evezés 20 fokos meleg vízen",
       "organizerId": "eventus-vizitura",
@@ -935,6 +923,18 @@
       "assumeUpcoming": false,
       "location": "Castrum, Hévíz 8380, Magyarország",
       "url": "https://www.facebook.com/events/1469111775037497/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-1085006077264437",
+      "title": "Hévíz-patak tündérrózsák - evezés 20 fokos meleg vízen",
+      "organizerId": "eventus-vizitura",
+      "organizerName": "Eventus vízitúra",
+      "organizerUrl": "https://www.facebook.com/kenuklub.hu",
+      "rawWhen": "2027. január 24., vasárnap, 10:00–15:00 CET",
+      "assumeUpcoming": false,
+      "location": "Castrum, Hévíz 8380, Magyarország",
+      "url": "https://www.facebook.com/events/1085006077264437/",
       "source": "facebook"
     },
     {
