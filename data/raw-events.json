@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-05T14:14:38.087Z",
+  "scrapedAt": "2026-12-06T14:23:29.372Z",
   "events": [
     {
       "id": "fb-2544829089329023",
@@ -251,18 +251,6 @@
       "assumeUpcoming": false,
       "location": "Tópart sétány 15, Tata 2890, Magyarország",
       "url": "https://www.facebook.com/events/1605413080041738/",
-      "source": "facebook"
-    },
-    {
-      "id": "fb-1683072240159934",
-      "title": "Mikulás sup túra újratöltve 2026 /Ingyenes /",
-      "organizerId": "sup-the-lifestyle",
-      "organizerName": "SUP the Lifestyle",
-      "organizerUrl": "https://www.facebook.com/SUPtheLifestyle",
-      "rawWhen": "2026. december 6., vasárnap, 11:00 CET",
-      "assumeUpcoming": true,
-      "location": "DMTK Vizisport szakosztály vizi-telepe",
-      "url": "https://www.facebook.com/events/1683072240159934/",
       "source": "facebook"
     },
     {
@@ -524,7 +512,7 @@
       "organizerName": "Tihany Sport és Szabadidő",
       "organizerUrl": "https://www.facebook.com/tihanysport",
       "rawWhen": "2027. január 9., szombat, 8:00 CET",
-      "assumeUpcoming": false,
+      "assumeUpcoming": true,
       "location": "Major utca 58, Tihany 8237, Magyarország",
       "url": "https://www.facebook.com/events/1299764965125449/",
       "source": "facebook"
@@ -536,7 +524,7 @@
       "organizerName": "Tihany Sport és Szabadidő",
       "organizerUrl": "https://www.facebook.com/tihanysport",
       "rawWhen": "2027. szeptember 25., szombat, 8:00–16:00 CEST",
-      "assumeUpcoming": false,
+      "assumeUpcoming": true,
       "location": "Kotyogós Kávéterasz, Major utca, Tihany 8237, Magyarország",
       "url": "https://www.facebook.com/events/1066765649750984/",
       "source": "facebook"
