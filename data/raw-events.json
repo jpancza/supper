@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-07T16:54:43.439Z",
+  "scrapedAt": "2026-12-08T16:34:06.001Z",
   "events": [
     {
       "id": "fb-2544829089329023",
@@ -587,6 +587,18 @@
       "assumeUpcoming": false,
       "location": "Irány Balatonszemes! Célunk a Windsurf/SUP sport népszerűsítése és biztonságos oktatása. Szakértő csapatunkkal létrehozt… Továbbiak",
       "url": "https://www.facebook.com/events/1413297043775425/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-1142842251871799",
+      "title": "XVII. Tarifa - Kite és Wing túra és spanyol életérzés!",
+      "organizerId": "kiteline-se",
+      "organizerName": "Kiteline SE",
+      "organizerUrl": "https://www.facebook.com/kiteline.hu",
+      "rawWhen": "2027. máj. 18., 10:00 – 2027. máj. 25., 18:00 CEST",
+      "assumeUpcoming": false,
+      "location": "Aventura Tarifa, Calle Manuel de Mora Figueras, 11380 Tarifa (Cádiz), España",
+      "url": "https://www.facebook.com/events/1142842251871799/",
       "source": "facebook"
     },
     {
