@@ -1,18 +1,6 @@
 {
-  "scrapedAt": "2026-12-11T21:56:48.903Z",
+  "scrapedAt": "2026-12-12T20:38:16.891Z",
   "events": [
-    {
-      "id": "fb-2544829089329023",
-      "title": "Ronda Pulcsis Mikulás Sup túra Dunaharasztin",
-      "organizerId": "suprafel",
-      "organizerName": "SUPrafel",
-      "organizerUrl": "https://www.facebook.com/suprafel",
-      "rawWhen": "2026. december 12., szombat, 11:00–15:00 CET",
-      "assumeUpcoming": true,
-      "location": "Evezős utca 20, Dunaharaszti 2330, Magyarország",
-      "url": "https://www.facebook.com/events/2544829089329023/",
-      "source": "facebook"
-    },
     {
       "id": "fb-2306136436838098",
       "title": "Újévi Szaunázós sup túra a Lupán",
@@ -536,7 +524,7 @@
       "organizerName": "Tihany Sport és Szabadidő",
       "organizerUrl": "https://www.facebook.com/tihanysport",
       "rawWhen": "2027. január 9., szombat, 8:00 CET",
-      "assumeUpcoming": false,
+      "assumeUpcoming": true,
       "location": "Major utca 58, Tihany 8237, Magyarország",
       "url": "https://www.facebook.com/events/1299764965125449/",
       "source": "facebook"
@@ -548,7 +536,7 @@
       "organizerName": "Tihany Sport és Szabadidő",
       "organizerUrl": "https://www.facebook.com/tihanysport",
       "rawWhen": "2027. szeptember 25., szombat, 8:00–16:00 CEST",
-      "assumeUpcoming": false,
+      "assumeUpcoming": true,
       "location": "Kotyogós Kávéterasz, Major utca, Tihany 8237, Magyarország",
       "url": "https://www.facebook.com/events/1066765649750984/",
       "source": "facebook"
@@ -866,18 +854,6 @@
       "source": "facebook"
     },
     {
-      "id": "fb-1081044484530979",
-      "title": "Hévíz-patak tündérrózsák - evezés 20 fokos meleg vízen",
-      "organizerId": "eventus-vizitura",
-      "organizerName": "Eventus vízitúra",
-      "organizerUrl": "https://www.facebook.com/kenuklub.hu",
-      "rawWhen": "2026. december 12., szombat, 10:00–15:00 CET",
-      "assumeUpcoming": false,
-      "location": "Castrum, Hévíz 8380, Magyarország",
-      "url": "https://www.facebook.com/events/1081044484530979/",
-      "source": "facebook"
-    },
-    {
       "id": "fb-947549818039097",
       "title": "Eventus családi sítábor - oktatással",
       "organizerId": "eventus-vizitura",
@@ -959,6 +935,18 @@
       "assumeUpcoming": false,
       "location": "Castrum, Hévíz 8380, Magyarország",
       "url": "https://www.facebook.com/events/1085006077264437/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-4350222638441732",
+      "title": "Hévíz-patak tündérrózsák - evezés 20 fokos meleg vízen",
+      "organizerId": "eventus-vizitura",
+      "organizerName": "Eventus vízitúra",
+      "organizerUrl": "https://www.facebook.com/kenuklub.hu",
+      "rawWhen": "2027. február 6., szombat, 10:00–15:00 CET",
+      "assumeUpcoming": false,
+      "location": "Castrum, Hévíz 8380, Magyarország",
+      "url": "https://www.facebook.com/events/4350222638441732/",
       "source": "facebook"
     },
     {

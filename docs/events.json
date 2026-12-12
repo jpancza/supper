@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T21:56:49.402Z",
+  "lastUpdated": "2026-12-12T20:38:17.265Z",
   "events": [
     {
       "id": "fb-196206901787809",
@@ -4357,11 +4357,11 @@
       "lat": 46.7834304,
       "lon": 17.1950845,
       "weather": {
-        "tempMax": 5.2,
-        "tempMin": -0.3,
-        "precipProbability": 33,
-        "windSpeed": 11.2,
-        "windDirection": 293
+        "tempMax": 5.1,
+        "tempMin": -1.2,
+        "precipProbability": 45,
+        "windSpeed": 11.8,
+        "windDirection": 310
       }
     },
     {
@@ -4381,11 +4381,11 @@
       "lat": 47.3610808,
       "lon": 19.0830184,
       "weather": {
-        "tempMax": 4.3,
-        "tempMin": 0.8,
-        "precipProbability": 6,
-        "windSpeed": 28.1,
-        "windDirection": 291
+        "tempMax": 4.4,
+        "tempMin": 0.5,
+        "precipProbability": 14,
+        "windSpeed": 29.2,
+        "windDirection": 287
       }
     },
     {
