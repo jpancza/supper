@@ -119,13 +119,6 @@
     ]
   },
   {
-    "id": "eventus-vizitura",
-    "name": "Eventus vízitúra",
-    "sources": [
-      { "type": "facebook", "url": "https://www.facebook.com/kenuklub.hu" }
-    ]
-  },
-  {
     "id": "sup-arrabona",
     "name": "SUP Arrabona",
     "sources": [
