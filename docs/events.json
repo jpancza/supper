@@ -778,6 +778,7 @@
       "location": "Izačić, Federation Of Bosnia And Herzegovina, Bosnia And Herzegovina",
       "url": "https://www.facebook.com/events/945465721148056/",
       "source": "facebook",
+      "hidden": true,
       "lat": 44.8760769,
       "lon": 15.7921569
     },
