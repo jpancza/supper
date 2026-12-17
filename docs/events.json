@@ -4324,7 +4324,8 @@
         "precipProbability": 0,
         "windSpeed": 11.2,
         "windDirection": 350
-      }
+      },
+      "hidden": true
     },
     {
       "id": "fb-1683072240159934",
@@ -4363,7 +4364,8 @@
         "precipProbability": 45,
         "windSpeed": 11.8,
         "windDirection": 310
-      }
+      },
+      "hidden": true
     },
     {
       "id": "fb-2544829089329023",
@@ -4438,7 +4440,8 @@
       "url": "https://www.facebook.com/events/1590871689413565/",
       "source": "facebook",
       "lat": 46.7834304,
-      "lon": 17.1950845
+      "lon": 17.1950845,
+      "hidden": true
     },
     {
       "id": "fb-2315257429286268",
@@ -4455,7 +4458,8 @@
       "url": "https://www.facebook.com/events/2315257429286268/",
       "source": "facebook",
       "lat": 46.7834304,
-      "lon": 17.1950845
+      "lon": 17.1950845,
+      "hidden": true
     },
     {
       "id": "fb-1469111775037497",
@@ -4472,7 +4476,8 @@
       "url": "https://www.facebook.com/events/1469111775037497/",
       "source": "facebook",
       "lat": 46.7834304,
-      "lon": 17.1950845
+      "lon": 17.1950845,
+      "hidden": true
     },
     {
       "id": "fb-1085006077264437",
@@ -4489,7 +4494,8 @@
       "url": "https://www.facebook.com/events/1085006077264437/",
       "source": "facebook",
       "lat": 46.7834304,
-      "lon": 17.1950845
+      "lon": 17.1950845,
+      "hidden": true
     },
     {
       "id": "fb-4350222638441732",
@@ -4506,7 +4512,8 @@
       "url": "https://www.facebook.com/events/4350222638441732/",
       "source": "facebook",
       "lat": 46.7834304,
-      "lon": 17.1950845
+      "lon": 17.1950845,
+      "hidden": true
     },
     {
       "id": "fb-1104578995836629",
