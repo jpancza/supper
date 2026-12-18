@@ -147,6 +147,13 @@
     ]
   },
   {
+    "id": "supshop.hu",
+    "name": "SUPshop.hu",
+    "sources": [
+      { "type": "facebook", "url": "https://www.facebook.com/supshop.hu" }
+    ]
+  },  
+  {
     "id": "supway",
     "name": "Supway Hungary",
     "sources": [
