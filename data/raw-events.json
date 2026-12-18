@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-18T11:17:42.940Z",
+  "scrapedAt": "2026-12-18T11:32:22.717Z",
   "events": [
     {
       "id": "fb-2306136436838098",
@@ -524,7 +524,7 @@
       "organizerName": "Tihany Sport és Szabadidő",
       "organizerUrl": "https://www.facebook.com/tihanysport",
       "rawWhen": "2027. január 9., szombat, 8:00 CET",
-      "assumeUpcoming": false,
+      "assumeUpcoming": true,
       "location": "Major utca 58, Tihany 8237, Magyarország",
       "url": "https://www.facebook.com/events/1299764965125449/",
       "source": "facebook"
@@ -536,7 +536,7 @@
       "organizerName": "Tihany Sport és Szabadidő",
       "organizerUrl": "https://www.facebook.com/tihanysport",
       "rawWhen": "2027. szeptember 25., szombat, 8:00–16:00 CEST",
-      "assumeUpcoming": false,
+      "assumeUpcoming": true,
       "location": "Kotyogós Kávéterasz, Major utca, Tihany 8237, Magyarország",
       "url": "https://www.facebook.com/events/1066765649750984/",
       "source": "facebook"
@@ -1163,6 +1163,18 @@
       "assumeUpcoming": false,
       "location": "Artkartell Projectspace, Budapest 1033, Magyarország",
       "url": "https://www.facebook.com/events/2142987266336366/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-1684837316618725",
+      "title": "Különleges évzárás - Szilveszteri SUP túra és évzáró a Dunán!",
+      "organizerId": "supshop.hu",
+      "organizerName": "SUPshop.hu",
+      "organizerUrl": "https://www.facebook.com/supshop.hu",
+      "rawWhen": "2026. december 31., csütörtök, 10:00 CET",
+      "assumeUpcoming": false,
+      "location": "Római part 34, Budapest (Magyarország)",
+      "url": "https://www.facebook.com/events/1684837316618725/",
       "source": "facebook"
     },
     {

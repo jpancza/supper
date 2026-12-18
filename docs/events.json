@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T11:17:43.066Z",
+  "lastUpdated": "2026-12-18T11:32:24.538Z",
   "events": [
     {
       "id": "fb-196206901787809",
@@ -4407,6 +4407,23 @@
       "source": "facebook",
       "lat": 35.9311442,
       "lon": 14.3951627
+    },
+    {
+      "id": "fb-1684837316618725",
+      "title": "Különleges évzárás - Szilveszteri SUP túra és évzáró a Dunán!",
+      "organizerId": "supshop.hu",
+      "organizerName": "SUPshop.hu",
+      "organizerUrl": "https://www.facebook.com/supshop.hu",
+      "dateISO": "2026-12-31",
+      "timeText": "10:00",
+      "endDateISO": null,
+      "endTimeText": null,
+      "rawWhen": "2026. december 31., csütörtök, 10:00 CET",
+      "location": "Római part 34, Budapest (Magyarország)",
+      "url": "https://www.facebook.com/events/1684837316618725/",
+      "source": "facebook",
+      "lat": 47.5723278,
+      "lon": 19.0651217
     },
     {
       "id": "fb-2306136436838098",
