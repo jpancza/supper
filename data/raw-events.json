@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-18T11:32:22.717Z",
+  "scrapedAt": "2026-12-19T10:41:12.367Z",
   "events": [
     {
       "id": "fb-2306136436838098",
@@ -1163,6 +1163,90 @@
       "assumeUpcoming": false,
       "location": "Artkartell Projectspace, Budapest 1033, Magyarország",
       "url": "https://www.facebook.com/events/2142987266336366/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-3410552679114745",
+      "title": "Ráckevei SUP túra vadregényes lagúna látogatással",
+      "organizerId": "superyogi",
+      "organizerName": "SuperYogi",
+      "organizerUrl": "https://www.facebook.com/jules.toth",
+      "rawWhen": "2026. július 10., péntek, 10:00–15:00 CEST",
+      "assumeUpcoming": false,
+      "location": "Nyírfa utca 16, Ráckeve 2300, Magyarország",
+      "url": "https://www.facebook.com/events/3410552679114745/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-880857577792005",
+      "title": "SUP STRAND PIKNIK SUMMER PARTY",
+      "organizerId": "superyogi",
+      "organizerName": "SuperYogi",
+      "organizerUrl": "https://www.facebook.com/jules.toth",
+      "rawWhen": "2026. június 27., szombat, 10:00–17:00 CEST",
+      "assumeUpcoming": false,
+      "location": "Egy csodás strand és kemping a Kis-Duna partján, Ráckevén. Várunk mindenkit nagy szeretettel!",
+      "url": "https://www.facebook.com/events/880857577792005/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-2340085066527055",
+      "title": "Bilinguál Munka utáni SUP túra Budapesten Halas Gusztitól",
+      "organizerId": "superyogi",
+      "organizerName": "SuperYogi",
+      "organizerUrl": "https://www.facebook.com/jules.toth",
+      "rawWhen": "2026. június 11., csütörtök, 17:00–20:00 CEST",
+      "assumeUpcoming": false,
+      "location": "Gusztinál a legjobb a hekk!",
+      "url": "https://www.facebook.com/events/2340085066527055/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-1997733307770210",
+      "title": "Ráckevei SUP túra vadregényes lagúna látogatással",
+      "organizerId": "superyogi",
+      "organizerName": "SuperYogi",
+      "organizerUrl": "https://www.facebook.com/jules.toth",
+      "rawWhen": "2026. június 7., vasárnap, 10:00–15:00 CEST",
+      "assumeUpcoming": false,
+      "location": "Nyírfa utca 16, Ráckeve 2300, Magyarország",
+      "url": "https://www.facebook.com/events/1997733307770210/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-2045282726023537",
+      "title": "Ráckevei SUP túra vadregényes lagúna látogatással",
+      "organizerId": "superyogi",
+      "organizerName": "SuperYogi",
+      "organizerUrl": "https://www.facebook.com/jules.toth",
+      "rawWhen": "2026. május 25., hétfő, 10:00–17:00 CEST",
+      "assumeUpcoming": false,
+      "location": "Nyírfa utca 16, Ráckeve 2300, Magyarország",
+      "url": "https://www.facebook.com/events/2045282726023537/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-1855136408503023",
+      "title": "Teknősnéző bilingual SUP vadregényes Balabán Túra",
+      "organizerId": "superyogi",
+      "organizerName": "SuperYogi",
+      "organizerUrl": "https://www.facebook.com/jules.toth",
+      "rawWhen": "2026. május 23., szombat, 11:00–16:00 CEST",
+      "assumeUpcoming": false,
+      "location": "Egy csodás strand és kemping a Kis-Duna partján, Ráckevén. Várunk mindenkit nagy szeretettel!",
+      "url": "https://www.facebook.com/events/1855136408503023/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-1469022158305764",
+      "title": "Teknősnéző bilingual SUP vadregényes Balabán Túra",
+      "organizerId": "superyogi",
+      "organizerName": "SuperYogi",
+      "organizerUrl": "https://www.facebook.com/jules.toth",
+      "rawWhen": "2026. május 23., szombat, 11:00–16:00 CEST",
+      "assumeUpcoming": false,
+      "location": "Egy csodás strand és kemping a Kis-Duna partján, Ráckevén. Várunk mindenkit nagy szeretettel!",
+      "url": "https://www.facebook.com/events/1469022158305764/",
       "source": "facebook"
     },
     {
