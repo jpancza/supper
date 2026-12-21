@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T11:59:28.733Z",
+  "lastUpdated": "2026-12-21T12:56:17.134Z",
   "events": [
     {
       "id": "fb-196206901787809",
@@ -29,11 +29,11 @@
       "endDateISO": null,
       "endTimeText": "17:00",
       "rawWhen": "2021. június 26., szombat, 8:00–17:00 CEST",
-      "location": "Deák Ferenc sétány 4., Siófok",
+      "location": "Deák Ferenc sétány 4., Siófok (Magyarország)",
       "url": "https://www.facebook.com/events/433071114399367/",
       "source": "facebook",
-      "lat": 46.9023063,
-      "lon": 18.0220979
+      "lat": 46.9031786,
+      "lon": 18.0246147
     },
     {
       "id": "fb-661620218483353",
@@ -46,11 +46,11 @@
       "endDateISO": null,
       "endTimeText": null,
       "rawWhen": "2022. július 16., szombat, 10:00 CEST",
-      "location": "Deák Ferenc sétány 4., Siófok",
+      "location": "Deák Ferenc sétány 4., Siófok (Magyarország)",
       "url": "https://www.facebook.com/events/661620218483353/",
       "source": "facebook",
-      "lat": 46.9023063,
-      "lon": 18.0220979
+      "lat": 46.9031786,
+      "lon": 18.0246147
     },
     {
       "id": "fb-437744534809816",
@@ -80,7 +80,7 @@
       "endDateISO": "2023-02-26",
       "endTimeText": "16:00",
       "rawWhen": "2023. febr. 23., 12:00 – 2023. febr. 26., 16:00 CET",
-      "location": "Albertirsai út 10., Budapest",
+      "location": "Albertirsai út 10., Budapest (Magyarország)",
       "url": "https://www.facebook.com/events/901964684478317/",
       "source": "facebook",
       "lat": 47.4937038,
@@ -97,7 +97,7 @@
       "endDateISO": "2023-06-17",
       "endTimeText": "12:00",
       "rawWhen": "2023. jún. 10., 9:00 – 2023. jún. 17., 12:00 CEST",
-      "location": "Római part 29., Budapest",
+      "location": "Római part 29., Budapest (Magyarország)",
       "url": "https://www.facebook.com/events/592407802436174/",
       "source": "facebook",
       "lat": 47.5711734,
@@ -114,7 +114,7 @@
       "endDateISO": "2023-06-18",
       "endTimeText": "00:00",
       "rawWhen": "2023. jún. 16., 13:00 – 2023. jún. 18., 0:00 CEST",
-      "location": "Római part 29., Budapest",
+      "location": "Római part 29., Budapest (Magyarország)",
       "url": "https://www.facebook.com/events/2040818256309021/",
       "source": "facebook",
       "lat": 47.5347939,
@@ -131,7 +131,7 @@
       "endDateISO": null,
       "endTimeText": null,
       "rawWhen": "2023. június 24., szombat, 8:00 CEST",
-      "location": "Petőfi Sétány 3, Siófok",
+      "location": "Petőfi Sétány 3, Siófok (Magyarország)",
       "url": "https://www.facebook.com/events/278106637910025/",
       "source": "facebook",
       "lat": 46.9122982,
@@ -148,7 +148,7 @@
       "endDateISO": "2024-02-25",
       "endTimeText": "17:00",
       "rawWhen": "2024. febr. 22., 12:00 – 2024. febr. 25., 17:00 CET",
-      "location": "Albertirsai út 10., Budapest",
+      "location": "Albertirsai út 10., Budapest (Magyarország)",
       "url": "https://www.facebook.com/events/2725885124228702/",
       "source": "facebook",
       "lat": 47.4937038,
@@ -448,11 +448,11 @@
       "endDateISO": null,
       "endTimeText": "16:00",
       "rawWhen": "2026. május 23., szombat, 11:00–16:00 CEST",
-      "location": "Dömsödi út 4., Ráckeve (Pest megye)",
+      "location": "Dömsödi út 4., Ráckeve (Pest megye, Magyarország)",
       "url": "https://www.facebook.com/events/1855136408503023/",
       "source": "facebook",
-      "lat": 47.1591417,
-      "lon": 18.9531615
+      "lat": 47.1529703,
+      "lon": 18.9564434
     },
     {
       "id": "fb-1469022158305764",
@@ -465,11 +465,11 @@
       "endDateISO": null,
       "endTimeText": "16:00",
       "rawWhen": "2026. május 23., szombat, 11:00–16:00 CEST",
-      "location": "Dömsödi út 4., Ráckeve (Pest megye)",
+      "location": "Dömsödi út 4., Ráckeve (Pest megye, Magyarország)",
       "url": "https://www.facebook.com/events/1469022158305764/",
       "source": "facebook",
-      "lat": 47.1591417,
-      "lon": 18.9531615
+      "lat": 47.1529703,
+      "lon": 18.9564434
     },
     {
       "id": "fb-2045282726023537",
@@ -633,11 +633,11 @@
       "endDateISO": null,
       "endTimeText": "17:00",
       "rawWhen": "2026. június 27., szombat, 10:00–17:00 CEST",
-      "location": "Dömsödi út 4., Ráckeve (Pest megye)",
+      "location": "Dömsödi út 4., Ráckeve (Pest megye, Magyarország)",
       "url": "https://www.facebook.com/events/880857577792005/",
       "source": "facebook",
-      "lat": 47.1591417,
-      "lon": 18.9531615
+      "lat": 47.1529703,
+      "lon": 18.9564434
     },
     {
       "id": "fb-4331610607101718",
@@ -701,7 +701,7 @@
       "endDateISO": null,
       "endTimeText": null,
       "rawWhen": "2026. július 6., hétfő, 18:30 CEST",
-      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye)",
+      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye, Magyarország)",
       "url": "https://www.facebook.com/events/1281944250473296/",
       "source": "facebook",
       "lat": 47.6425734,
@@ -2692,7 +2692,7 @@
       "endDateISO": null,
       "endTimeText": null,
       "rawWhen": "2026. augusztus 19., szerda, 18:00 CEST",
-      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye)",
+      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye, Magyarország)",
       "url": "https://www.facebook.com/events/1076637531975640/",
       "source": "facebook",
       "lat": 47.6425734,
@@ -2934,7 +2934,7 @@
       "endDateISO": null,
       "endTimeText": null,
       "rawWhen": "2026. augusztus 23., vasárnap, 18:00 CEST",
-      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye)",
+      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye, Magyarország)",
       "url": "https://www.facebook.com/events/1555233602734236/",
       "source": "facebook",
       "lat": 47.6425734,
@@ -3120,7 +3120,7 @@
       "endDateISO": null,
       "endTimeText": null,
       "rawWhen": "2026. augusztus 28., péntek, 18:00 CEST",
-      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye)",
+      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye, Magyarország)",
       "url": "https://www.facebook.com/events/1727340378315617/",
       "source": "facebook",
       "lat": 47.6425734,
@@ -4580,7 +4580,7 @@
       "endDateISO": null,
       "endTimeText": null,
       "rawWhen": "2026. december 31., csütörtök, 10:00 CET",
-      "location": "Római part 34, Budapest",
+      "location": "Római part 34, Budapest (Magyarország)",
       "url": "https://www.facebook.com/events/1684837316618725/",
       "source": "facebook",
       "lat": 47.5723278,
@@ -4597,11 +4597,11 @@
       "endDateISO": null,
       "endTimeText": "16:00",
       "rawWhen": "2027. január 1., péntek, 13:00–16:00 CET",
-      "location": "Duna-part, Vitorlás utca 3. (strand mellett), Kiskunlacháza (Pest megye)",
+      "location": "Duna-part, Vitorlás utca 3. (strand mellett), Kiskunlacháza (Pest megye, Magyarország)",
       "url": "https://www.facebook.com/events/3056890491346387/",
       "source": "facebook",
-      "lat": 47.1985692,
-      "lon": 18.9588985
+      "lat": 47.1903391,
+      "lon": 19.00569
     },
     {
       "id": "fb-2306136436838098",
@@ -4741,9 +4741,9 @@
       "location": "Aventura Tarifa, Calle Manuel de Mora Figueras, 11380 Tarifa (Cádiz), España",
       "url": "https://www.facebook.com/events/1142842251871799/",
       "source": "facebook",
+      "hidden": true,
       "lat": 36.0163665,
-      "lon": -5.6079414,
-      "hidden": true
+      "lon": -5.6079414
     },
     {
       "id": "fb-1703167851379518",

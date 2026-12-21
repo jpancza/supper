@@ -496,5 +496,29 @@
   "Aventura Tarifa, Calle Manuel de Mora Figueras, 11380 Tarifa (Cádiz), España": {
     "lat": 36.0163665,
     "lon": -5.6079414
+  },
+  "Deák Ferenc sétány 4., Siófok (Magyarország)": {
+    "lat": 46.9031786,
+    "lon": 18.0246147
+  },
+  "Római part 29., Budapest (Magyarország)": {
+    "lat": 47.5711734,
+    "lon": 19.064441
+  },
+  "Petőfi Sétány 3, Siófok (Magyarország)": {
+    "lat": 46.9122982,
+    "lon": 18.0539112
+  },
+  "Dömsödi út 4., Ráckeve (Pest megye, Magyarország)": {
+    "lat": 47.1529703,
+    "lon": 18.9564434
+  },
+  "Tópart sétány 13., Tata (Komárom-Esztergom megye, Magyarország)": {
+    "lat": 47.6425734,
+    "lon": 18.3385848
+  },
+  "Duna-part, Vitorlás utca 3. (strand mellett), Kiskunlacháza (Pest megye, Magyarország)": {
+    "lat": 47.1903391,
+    "lon": 19.00569
   }
 }
