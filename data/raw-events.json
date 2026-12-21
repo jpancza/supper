@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-20T10:46:43.892Z",
+  "scrapedAt": "2026-12-21T08:55:32.992Z",
   "events": [
     {
       "id": "fb-2306136436838098",
@@ -1259,6 +1259,18 @@
       "assumeUpcoming": false,
       "location": "Római part 34, Budapest (Magyarország)",
       "url": "https://www.facebook.com/events/1684837316618725/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-3056890491346387",
+      "title": "Újév a Dunán!",
+      "organizerId": "supsport",
+      "organizerName": "SUPsport Kiskunlaczháza",
+      "organizerUrl": "https://www.facebook.com/p/SUPsport-Kiskunlacháza-100057252257424/",
+      "rawWhen": "2027. január 1., péntek, 13:00–16:00 CET",
+      "assumeUpcoming": true,
+      "location": "A Ráckevei-Soroksári Duna ág kiskunlacházi szakaszának vízi központja.",
+      "url": "https://www.facebook.com/events/3056890491346387/",
       "source": "facebook"
     },
     {
