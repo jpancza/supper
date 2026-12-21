@@ -87,9 +87,15 @@ function parseHungarianEventDate(line, { now = new Date(), assumeUpcoming = true
   return { dateISO, timeText, endDateISO, endTimeText };
 }
 
-function isSupRelated(title) {
+// "SUP" at the start of a word (SUP, SUPpal, SUP-túra, SUPozás), but not
+// "super", "support" and the like.
+const SUP_WORD = /(?<!\p{L})sup(?!er|port|ply|reme|pl)/iu;
+
+// The title may say "sup" or "evez" anywhere; the much longer description only
+// counts if it mentions SUP itself ("evez" there would let in canoe trips).
+function isSupRelated(title, description) {
   const t = (title || '').toLowerCase();
-  return t.includes('sup') || t.includes('evez');
+  return t.includes('sup') || t.includes('evez') || SUP_WORD.test(description || '');
 }
 
 async function loadExisting() {
@@ -124,6 +130,14 @@ function stripCountryPostcodePrefix(s) {
 // progressively shorter fallback queries by dropping the leading (usually
 // street-level) segment, without ever falling back to just the country name.
 function buildGeocodeQueries(location) {
+  const queries = queriesFor(location);
+  // Remarks in parentheses ("(strand mellett)", "(Pest megye)") make
+  // Nominatim find nothing, so retry without them.
+  const plain = location.replace(/\s*\([^)]*\)/g, '').trim();
+  return plain && plain !== location ? [...new Set([...queries, ...queriesFor(plain)])] : queries;
+}
+
+function queriesFor(location) {
   const parts = location.split(',').map((s) => s.trim()).filter(Boolean);
   const queries = [location];
   for (let i = 1; i < parts.length - 1; i++) {
@@ -423,12 +437,12 @@ async function main() {
   const raw = JSON.parse(await readFile(RAW_EVENTS_PATH, 'utf-8'));
   const existing = await loadExisting();
 
-  let scraped = raw.events.map(toProcessedEvent).filter(Boolean);
-  const droppedByDate = raw.events.length - scraped.length;
+  // Filtered on the raw records: processed events don't carry the description.
+  const relevant = raw.events.filter((e) => isSupRelated(e.title, e.description));
+  const droppedByKeyword = raw.events.length - relevant.length;
 
-  const beforeKeywordFilter = scraped.length;
-  scraped = scraped.filter((e) => isSupRelated(e.title));
-  const droppedByKeyword = beforeKeywordFilter - scraped.length;
+  let scraped = relevant.map(toProcessedEvent).filter(Boolean);
+  const droppedByDate = relevant.length - scraped.length;
 
   // Every event ever seen (kezi/manual or scraped) stays forever, keyed by
   // URL — a URL missing from today's scrape (event already happened and its

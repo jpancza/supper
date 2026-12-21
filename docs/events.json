@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T09:35:18.033Z",
+  "lastUpdated": "2026-12-21T11:59:28.733Z",
   "events": [
     {
       "id": "fb-196206901787809",
@@ -29,11 +29,11 @@
       "endDateISO": null,
       "endTimeText": "17:00",
       "rawWhen": "2021. június 26., szombat, 8:00–17:00 CEST",
-      "location": "A Siófoki Kajak-kenu Pont a szabadidősportot",
+      "location": "Deák Ferenc sétány 4., Siófok",
       "url": "https://www.facebook.com/events/433071114399367/",
       "source": "facebook",
-      "lat": 46.9071694,
-      "lon": 18.0541598
+      "lat": 46.9023063,
+      "lon": 18.0220979
     },
     {
       "id": "fb-661620218483353",
@@ -46,11 +46,11 @@
       "endDateISO": null,
       "endTimeText": null,
       "rawWhen": "2022. július 16., szombat, 10:00 CEST",
-      "location": "A Siófoki Kajak-kenu Pont a szabadidősportot",
+      "location": "Deák Ferenc sétány 4., Siófok",
       "url": "https://www.facebook.com/events/661620218483353/",
       "source": "facebook",
-      "lat": 46.9071694,
-      "lon": 18.0541598
+      "lat": 46.9023063,
+      "lon": 18.0220979
     },
     {
       "id": "fb-437744534809816",
@@ -80,11 +80,28 @@
       "endDateISO": "2023-02-26",
       "endTimeText": "16:00",
       "rawWhen": "2023. febr. 23., 12:00 – 2023. febr. 26., 16:00 CET",
-      "location": "Albertirsai út 10., Budapest (Magyarország)",
+      "location": "Albertirsai út 10., Budapest",
       "url": "https://www.facebook.com/events/901964684478317/",
       "source": "facebook",
       "lat": 47.4937038,
       "lon": 19.1266448
+    },
+    {
+      "id": "fb-592407802436174",
+      "title": "Italian escape by Naturelle",
+      "organizerId": "supzone",
+      "organizerName": "SupZone",
+      "organizerUrl": "https://www.facebook.com/supzoneHU",
+      "dateISO": "2023-06-10",
+      "timeText": "09:00",
+      "endDateISO": "2023-06-17",
+      "endTimeText": "12:00",
+      "rawWhen": "2023. jún. 10., 9:00 – 2023. jún. 17., 12:00 CEST",
+      "location": "Római part 29., Budapest",
+      "url": "https://www.facebook.com/events/592407802436174/",
+      "source": "facebook",
+      "lat": 47.5711734,
+      "lon": 19.064441
     },
     {
       "id": "fb-2040818256309021",
@@ -97,7 +114,7 @@
       "endDateISO": "2023-06-18",
       "endTimeText": "00:00",
       "rawWhen": "2023. jún. 16., 13:00 – 2023. jún. 18., 0:00 CEST",
-      "location": "SUP-oznál végre Budapesten? Jó helyen jársz. Paddleboarding @ Budapest.",
+      "location": "Római part 29., Budapest",
       "url": "https://www.facebook.com/events/2040818256309021/",
       "source": "facebook",
       "lat": 47.5347939,
@@ -114,11 +131,11 @@
       "endDateISO": null,
       "endTimeText": null,
       "rawWhen": "2023. június 24., szombat, 8:00 CEST",
-      "location": "A siófoki Nagystrand a Balaton egyik legnagyobb és leglátogatottabb strandja.",
+      "location": "Petőfi Sétány 3, Siófok",
       "url": "https://www.facebook.com/events/278106637910025/",
       "source": "facebook",
-      "lat": 46.9071694,
-      "lon": 18.0541598
+      "lat": 46.9122982,
+      "lon": 18.0539112
     },
     {
       "id": "fb-2725885124228702",
@@ -131,9 +148,11 @@
       "endDateISO": "2024-02-25",
       "endTimeText": "17:00",
       "rawWhen": "2024. febr. 22., 12:00 – 2024. febr. 25., 17:00 CET",
-      "location": "A Hungexpo Zrt. Magyarország elismerten elsőszámú kiállításszervező cége.",
+      "location": "Albertirsai út 10., Budapest",
       "url": "https://www.facebook.com/events/2725885124228702/",
-      "source": "facebook"
+      "source": "facebook",
+      "lat": 47.4937038,
+      "lon": 19.1266448
     },
     {
       "id": "fb-799483498977715",
@@ -338,6 +357,23 @@
       "lon": 17.2816798
     },
     {
+      "id": "fb-1102846091479124",
+      "title": "Hangfürdő Tatán az Öreg-tó vízén",
+      "organizerId": "old-lake-sup",
+      "organizerName": "Old Lake SUP",
+      "organizerUrl": "https://www.facebook.com/oldlakesup",
+      "dateISO": "2025-09-21",
+      "timeText": "15:00",
+      "endDateISO": null,
+      "endTimeText": null,
+      "rawWhen": "2025. szeptember 21., vasárnap, 15:00 CEST",
+      "location": "Tatai Öreg-Tó, Május 1. út, Tata 2890, Magyarország",
+      "url": "https://www.facebook.com/events/1102846091479124/",
+      "source": "facebook",
+      "lat": 47.645488,
+      "lon": 18.3109228
+    },
+    {
       "id": "fb-2065462713931015",
       "title": "SUP oktatás és könnyed túra Győrben",
       "organizerId": "sup-arrabona",
@@ -412,9 +448,11 @@
       "endDateISO": null,
       "endTimeText": "16:00",
       "rawWhen": "2026. május 23., szombat, 11:00–16:00 CEST",
-      "location": "Egy csodás strand és kemping a Kis-Duna partján, Ráckevén. Várunk mindenkit nagy szeretettel!",
+      "location": "Dömsödi út 4., Ráckeve (Pest megye)",
       "url": "https://www.facebook.com/events/1855136408503023/",
-      "source": "facebook"
+      "source": "facebook",
+      "lat": 47.1591417,
+      "lon": 18.9531615
     },
     {
       "id": "fb-1469022158305764",
@@ -427,9 +465,11 @@
       "endDateISO": null,
       "endTimeText": "16:00",
       "rawWhen": "2026. május 23., szombat, 11:00–16:00 CEST",
-      "location": "Egy csodás strand és kemping a Kis-Duna partján, Ráckevén. Várunk mindenkit nagy szeretettel!",
+      "location": "Dömsödi út 4., Ráckeve (Pest megye)",
       "url": "https://www.facebook.com/events/1469022158305764/",
-      "source": "facebook"
+      "source": "facebook",
+      "lat": 47.1591417,
+      "lon": 18.9531615
     },
     {
       "id": "fb-2045282726023537",
@@ -593,9 +633,11 @@
       "endDateISO": null,
       "endTimeText": "17:00",
       "rawWhen": "2026. június 27., szombat, 10:00–17:00 CEST",
-      "location": "Egy csodás strand és kemping a Kis-Duna partján, Ráckevén. Várunk mindenkit nagy szeretettel!",
+      "location": "Dömsödi út 4., Ráckeve (Pest megye)",
       "url": "https://www.facebook.com/events/880857577792005/",
-      "source": "facebook"
+      "source": "facebook",
+      "lat": 47.1591417,
+      "lon": 18.9531615
     },
     {
       "id": "fb-4331610607101718",
@@ -647,6 +689,23 @@
       "source": "facebook",
       "lat": 47.8000375,
       "lon": 18.9101541
+    },
+    {
+      "id": "fb-1281944250473296",
+      "title": "Naplemente túra",
+      "organizerId": "old-lake-sup",
+      "organizerName": "Old Lake SUP",
+      "organizerUrl": "https://www.facebook.com/oldlakesup",
+      "dateISO": "2026-07-06",
+      "timeText": "18:30",
+      "endDateISO": null,
+      "endTimeText": null,
+      "rawWhen": "2026. július 6., hétfő, 18:30 CEST",
+      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye)",
+      "url": "https://www.facebook.com/events/1281944250473296/",
+      "source": "facebook",
+      "lat": 47.6425734,
+      "lon": 18.3385848
     },
     {
       "id": "fb-3410552679114745",
@@ -1344,6 +1403,23 @@
       }
     },
     {
+      "id": "fb-4532194447016037",
+      "title": "Lebegő hangfürdő Tatán",
+      "organizerId": "old-lake-sup",
+      "organizerName": "Old Lake SUP",
+      "organizerUrl": "https://www.facebook.com/oldlakesup",
+      "dateISO": "2026-07-31",
+      "timeText": "19:00",
+      "endDateISO": null,
+      "endTimeText": null,
+      "rawWhen": "2026. július 31., péntek, 19:00 CEST",
+      "location": "Tata",
+      "url": "https://www.facebook.com/events/4532194447016037/",
+      "source": "facebook",
+      "lat": 47.6516214,
+      "lon": 18.3282083
+    },
+    {
       "id": "fb-1031254566277272",
       "title": "Basic 1. - Kezdő SUP oktatás",
       "organizerId": "sup-and-go",
@@ -1612,6 +1688,23 @@
         "windSpeed": 14.8,
         "windDirection": 186
       }
+    },
+    {
+      "id": "fb-1634303524336410",
+      "title": "Lebegő hangfürdő Tatán",
+      "organizerId": "old-lake-sup",
+      "organizerName": "Old Lake SUP",
+      "organizerUrl": "https://www.facebook.com/oldlakesup",
+      "dateISO": "2026-08-01",
+      "timeText": "19:00",
+      "endDateISO": null,
+      "endTimeText": null,
+      "rawWhen": "2026. augusztus 1., szombat, 19:00 CEST",
+      "location": "Tata",
+      "url": "https://www.facebook.com/events/1634303524336410/",
+      "source": "facebook",
+      "lat": 47.6516214,
+      "lon": 18.3282083
     },
     {
       "id": "fb-2165347574404391",
@@ -2589,6 +2682,23 @@
       "lon": 15.6860003
     },
     {
+      "id": "fb-1076637531975640",
+      "title": "Naplemente túra",
+      "organizerId": "old-lake-sup",
+      "organizerName": "Old Lake SUP",
+      "organizerUrl": "https://www.facebook.com/oldlakesup",
+      "dateISO": "2026-08-19",
+      "timeText": "18:00",
+      "endDateISO": null,
+      "endTimeText": null,
+      "rawWhen": "2026. augusztus 19., szerda, 18:00 CEST",
+      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye)",
+      "url": "https://www.facebook.com/events/1076637531975640/",
+      "source": "facebook",
+      "lat": 47.6425734,
+      "lon": 18.3385848
+    },
+    {
       "id": "fb-1314328250690466",
       "title": "Ünnepi sup túra az RSD legszebb csatornáján",
       "organizerId": "sup-the-lifestyle",
@@ -2814,6 +2924,23 @@
       }
     },
     {
+      "id": "fb-1555233602734236",
+      "title": "Naplemente túra",
+      "organizerId": "old-lake-sup",
+      "organizerName": "Old Lake SUP",
+      "organizerUrl": "https://www.facebook.com/oldlakesup",
+      "dateISO": "2026-08-23",
+      "timeText": "18:00",
+      "endDateISO": null,
+      "endTimeText": null,
+      "rawWhen": "2026. augusztus 23., vasárnap, 18:00 CEST",
+      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye)",
+      "url": "https://www.facebook.com/events/1555233602734236/",
+      "source": "facebook",
+      "lat": 47.6425734,
+      "lon": 18.3385848
+    },
+    {
       "id": "fb-1081917117515070",
       "title": "Sup technikai oktatás Márton Karcsival",
       "organizerId": "suprafel",
@@ -2981,6 +3108,23 @@
         "windSpeed": 26.7,
         "windDirection": 124
       }
+    },
+    {
+      "id": "fb-1727340378315617",
+      "title": "Naplemente túra",
+      "organizerId": "old-lake-sup",
+      "organizerName": "Old Lake SUP",
+      "organizerUrl": "https://www.facebook.com/oldlakesup",
+      "dateISO": "2026-08-28",
+      "timeText": "18:00",
+      "endDateISO": null,
+      "endTimeText": null,
+      "rawWhen": "2026. augusztus 28., péntek, 18:00 CEST",
+      "location": "Tópart sétány 13., Tata (Komárom-Esztergom megye)",
+      "url": "https://www.facebook.com/events/1727340378315617/",
+      "source": "facebook",
+      "lat": 47.6425734,
+      "lon": 18.3385848
     },
     {
       "id": "fb-1686424870153536",
@@ -3995,6 +4139,23 @@
       "lon": 19.0830184
     },
     {
+      "id": "fb-1791315675204821",
+      "title": "Molnár-sziget északi csúcs - kezdő és gyakorlott 7 km",
+      "organizerId": "sup-and-go",
+      "organizerName": "SUP and Go",
+      "organizerUrl": "https://www.facebook.com/supandgo.budapest",
+      "dateISO": "2026-09-27",
+      "timeText": "10:00",
+      "endDateISO": null,
+      "endTimeText": "13:30",
+      "rawWhen": "2026. szeptember 27., vasárnap, 10:00–13:30 CEST",
+      "location": "Horgász part 68, Budapest 1239, Magyarország",
+      "url": "https://www.facebook.com/events/1791315675204821/",
+      "source": "facebook",
+      "lat": 47.3818192,
+      "lon": 19.101496
+    },
+    {
       "id": "fb-2130841200976128",
       "title": "Sup technikai oktatás Márton Karcsival",
       "organizerId": "suprafel",
@@ -4129,7 +4290,7 @@
       "endDateISO": null,
       "endTimeText": "13:30",
       "rawWhen": "2026. október 4., vasárnap, 10:30–13:30 CEST",
-      "location": "Találkozó 10.30-kor a Dunaharaszti, Szigeti műfüves foci pálya parkolójában, vízre szállás 11:00-kor a Dunaharaszti … Továbbiak",
+      "location": "Dunaharaszti",
       "url": "https://www.facebook.com/events/3184738638552958/",
       "source": "facebook",
       "lat": 47.3541549,
@@ -4419,11 +4580,28 @@
       "endDateISO": null,
       "endTimeText": null,
       "rawWhen": "2026. december 31., csütörtök, 10:00 CET",
-      "location": "Római part 34, Budapest (Magyarország)",
+      "location": "Római part 34, Budapest",
       "url": "https://www.facebook.com/events/1684837316618725/",
       "source": "facebook",
       "lat": 47.5723278,
       "lon": 19.0651217
+    },
+    {
+      "id": "fb-3056890491346387",
+      "title": "Újév a Dunán!",
+      "organizerId": "supsport",
+      "organizerName": "SUPsport Kiskunlacháza",
+      "organizerUrl": "https://www.facebook.com/p/SUPsport-Kiskunlacháza-100057252257424",
+      "dateISO": "2027-01-01",
+      "timeText": "13:00",
+      "endDateISO": null,
+      "endTimeText": "16:00",
+      "rawWhen": "2027. január 1., péntek, 13:00–16:00 CET",
+      "location": "Duna-part, Vitorlás utca 3. (strand mellett), Kiskunlacháza (Pest megye)",
+      "url": "https://www.facebook.com/events/3056890491346387/",
+      "source": "facebook",
+      "lat": 47.1985692,
+      "lon": 18.9588985
     },
     {
       "id": "fb-2306136436838098",
@@ -4548,6 +4726,24 @@
       "source": "facebook",
       "lat": 35.9311442,
       "lon": 14.3951627
+    },
+    {
+      "id": "fb-1142842251871799",
+      "title": "XVII. Tarifa - Kite és Wing túra és spanyol életérzés!",
+      "organizerId": "kiteline-se",
+      "organizerName": "Kiteline SE",
+      "organizerUrl": "https://www.facebook.com/kiteline.hu",
+      "dateISO": "2027-05-18",
+      "timeText": "10:00",
+      "endDateISO": "2027-05-25",
+      "endTimeText": "18:00",
+      "rawWhen": "2027. máj. 18., 10:00 – 2027. máj. 25., 18:00 CEST",
+      "location": "Aventura Tarifa, Calle Manuel de Mora Figueras, 11380 Tarifa (Cádiz), España",
+      "url": "https://www.facebook.com/events/1142842251871799/",
+      "source": "facebook",
+      "lat": 36.0163665,
+      "lon": -5.6079414,
+      "hidden": true
     },
     {
       "id": "fb-1703167851379518",

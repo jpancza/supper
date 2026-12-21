@@ -452,5 +452,49 @@
   "Római part 34, Budapest (Magyarország)": {
     "lat": 47.5723278,
     "lon": 19.0651217
+  },
+  "Deák Ferenc sétány 4., Siófok": {
+    "lat": 46.9023063,
+    "lon": 18.0220979
+  },
+  "Római part 29., Budapest": {
+    "lat": 47.5711734,
+    "lon": 19.064441
+  },
+  "Petőfi Sétány 3, Siófok": {
+    "lat": 46.9122982,
+    "lon": 18.0539112
+  },
+  "Tatai Öreg-Tó, Május 1. út, Tata 2890, Magyarország": {
+    "lat": 47.645488,
+    "lon": 18.3109228
+  },
+  "Dömsödi út 4., Ráckeve (Pest megye)": {
+    "lat": 47.1591417,
+    "lon": 18.9531615
+  },
+  "Tópart sétány 13., Tata (Komárom-Esztergom megye)": {
+    "lat": 47.6425734,
+    "lon": 18.3385848
+  },
+  "Tata": {
+    "lat": 47.6516214,
+    "lon": 18.3282083
+  },
+  "Dunaharaszti": {
+    "lat": 47.3541549,
+    "lon": 19.0912203
+  },
+  "Római part 34, Budapest": {
+    "lat": 47.5723278,
+    "lon": 19.0651217
+  },
+  "Duna-part, Vitorlás utca 3. (strand mellett), Kiskunlacháza (Pest megye)": {
+    "lat": 47.1985692,
+    "lon": 18.9588985
+  },
+  "Aventura Tarifa, Calle Manuel de Mora Figueras, 11380 Tarifa (Cádiz), España": {
+    "lat": 36.0163665,
+    "lon": -5.6079414
   }
 }
