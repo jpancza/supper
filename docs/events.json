@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T12:13:28.802Z",
+  "lastUpdated": "2026-12-24T12:22:09.562Z",
   "events": [
     {
       "id": "fb-196206901787809",
@@ -4567,7 +4567,14 @@
       "url": "https://www.facebook.com/events/2077455186222446/",
       "source": "facebook",
       "lat": 35.9311442,
-      "lon": 14.3951627
+      "lon": 14.3951627,
+      "weather": {
+        "tempMax": 17.1,
+        "tempMin": 13.4,
+        "precipProbability": 18,
+        "windSpeed": 7.1,
+        "windDirection": 204
+      }
     },
     {
       "id": "fb-1684837316618725",
