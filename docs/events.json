@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T12:22:09.562Z",
+  "lastUpdated": "2026-12-25T12:07:42.296Z",
   "events": [
     {
       "id": "fb-196206901787809",
@@ -4569,11 +4569,11 @@
       "lat": 35.9311442,
       "lon": 14.3951627,
       "weather": {
-        "tempMax": 17.1,
-        "tempMin": 13.4,
-        "precipProbability": 18,
-        "windSpeed": 7.1,
-        "windDirection": 204
+        "tempMax": 17,
+        "tempMin": 12.9,
+        "precipProbability": 8,
+        "windSpeed": 9.5,
+        "windDirection": 263
       }
     },
     {
@@ -4591,7 +4591,14 @@
       "url": "https://www.facebook.com/events/1684837316618725/",
       "source": "facebook",
       "lat": 47.5723278,
-      "lon": 19.0651217
+      "lon": 19.0651217,
+      "weather": {
+        "tempMax": 8.3,
+        "tempMin": 3.5,
+        "precipProbability": 76,
+        "windSpeed": 19.2,
+        "windDirection": 261
+      }
     },
     {
       "id": "fb-3056890491346387",
