@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T11:47:38.236Z",
+  "lastUpdated": "2026-12-28T14:07:54.779Z",
   "events": [
     {
       "id": "fb-196206901787809",
@@ -4569,11 +4569,11 @@
       "lat": 35.9311442,
       "lon": 14.3951627,
       "weather": {
-        "tempMax": 16.8,
-        "tempMin": 10,
+        "tempMax": 17,
+        "tempMin": 11.4,
         "precipProbability": 0,
-        "windSpeed": 7.6,
-        "windDirection": 72
+        "windSpeed": 8.7,
+        "windDirection": 193
       }
     },
     {
@@ -4593,11 +4593,11 @@
       "lat": 47.5723278,
       "lon": 19.0651217,
       "weather": {
-        "tempMax": 10.2,
+        "tempMax": 11.5,
         "tempMin": 4.4,
-        "precipProbability": 78,
-        "windSpeed": 17.7,
-        "windDirection": 191
+        "precipProbability": 76,
+        "windSpeed": 19.3,
+        "windDirection": 190
       }
     },
     {
@@ -4617,11 +4617,11 @@
       "lat": 47.1903391,
       "lon": 19.00569,
       "weather": {
-        "tempMax": 8.9,
-        "tempMin": 0.8,
-        "precipProbability": 56,
-        "windSpeed": 9.1,
-        "windDirection": 255
+        "tempMax": 9.3,
+        "tempMin": 3.7,
+        "precipProbability": 64,
+        "windSpeed": 16.8,
+        "windDirection": 193
       }
     },
     {
@@ -4641,11 +4641,11 @@
       "lat": 47.6266546,
       "lon": 19.0766669,
       "weather": {
-        "tempMax": 6,
-        "tempMin": -1.2,
-        "precipProbability": 55,
-        "windSpeed": 12.6,
-        "windDirection": 69
+        "tempMax": 6.7,
+        "tempMin": 2.1,
+        "precipProbability": 50,
+        "windSpeed": 21,
+        "windDirection": 214
       }
     },
     {
