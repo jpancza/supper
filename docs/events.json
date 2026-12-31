@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T12:47:28.708Z",
+  "lastUpdated": "2026-12-31T13:04:07.009Z",
   "events": [
     {
       "id": "fb-196206901787809",
@@ -408,6 +408,87 @@
       "lon": 1.2706805
     },
     {
+      "id": "fb-1546177833074242",
+      "title": "SUP HOLIDAY - Koh Phangan",
+      "organizerId": "supshop.hu",
+      "organizerName": "SUPshop.hu",
+      "organizerUrl": "https://www.facebook.com/supshop.hu",
+      "dateISO": "2026-02-08",
+      "timeText": "09:00",
+      "endDateISO": null,
+      "endTimeText": null,
+      "rawWhen": "2026. február 8., vasárnap, 9:00 CET",
+      "location": "Ha belelazulnál a februárba egy … Továbbiak",
+      "url": "https://www.facebook.com/events/1546177833074242/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-714363421731386",
+      "title": "I. WINTER CLASSIC – Téli SUP Hosszútáv",
+      "organizerId": "supshop.hu",
+      "organizerName": "SUPshop.hu",
+      "organizerUrl": "https://www.facebook.com/supshop.hu",
+      "dateISO": "2026-02-22",
+      "timeText": "09:00",
+      "endDateISO": null,
+      "endTimeText": null,
+      "rawWhen": "2026. február 22., vasárnap, 9:00 CET",
+      "location": "Silvercup, Balatonfüred 8230, Magyarország",
+      "url": "https://www.facebook.com/events/714363421731386/",
+      "source": "facebook",
+      "lat": 46.9567254,
+      "lon": 17.888892
+    },
+    {
+      "id": "fb-1632606821285499",
+      "title": "Húsvéti SUP VÁSÁR",
+      "organizerId": "supshop.hu",
+      "organizerName": "SUPshop.hu",
+      "organizerUrl": "https://www.facebook.com/supshop.hu",
+      "dateISO": "2026-04-02",
+      "timeText": "11:00",
+      "endDateISO": "2026-04-05",
+      "endTimeText": "15:00",
+      "rawWhen": "Ápr. 2., 11:00 – ápr. 5., 15:00 CEST",
+      "location": "Itt a remek alkalom, hogy megvásárold álma… Továbbiak",
+      "url": "https://www.facebook.com/events/1632606821285499/",
+      "source": "facebook"
+    },
+    {
+      "id": "fb-2092232351615131",
+      "title": "I. WINTER CLASSIC – SUP hosszútáv a Balatonon",
+      "organizerId": "supshop.hu",
+      "organizerName": "SUPshop.hu",
+      "organizerUrl": "https://www.facebook.com/supshop.hu",
+      "dateISO": "2026-04-11",
+      "timeText": "09:00",
+      "endDateISO": null,
+      "endTimeText": null,
+      "rawWhen": "2026. április 11., szombat, 9:00 CEST",
+      "location": "Silvercup, Balatonfüred 8230, Magyarország",
+      "url": "https://www.facebook.com/events/2092232351615131/",
+      "source": "facebook",
+      "lat": 46.9567254,
+      "lon": 17.888892
+    },
+    {
+      "id": "fb-872042345399135",
+      "title": "6. STARBOARD SUP EDZŐTÁBOR – INDUL A 2026-OS SZEZON!",
+      "organizerId": "supshop.hu",
+      "organizerName": "SUPshop.hu",
+      "organizerUrl": "https://www.facebook.com/supshop.hu",
+      "dateISO": "2026-04-24",
+      "timeText": "10:00",
+      "endDateISO": "2026-04-26",
+      "endTimeText": "17:00",
+      "rawWhen": "Ápr. 24., 10:00 – ápr. 26., 17:00 CEST",
+      "location": "Dunavarsányi Olimpiai központ, Dunavarsány 2336, Magyarország",
+      "url": "https://www.facebook.com/events/872042345399135/",
+      "source": "facebook",
+      "lat": 47.3125611,
+      "lon": 19.0374877
+    },
+    {
       "id": "fb-959613836671768",
       "title": "Teknősnéző bilingual SUP vadregényes Balabán Túra",
       "organizerId": "superyogi",
@@ -521,6 +602,23 @@
       "source": "facebook",
       "lat": 47.1533734,
       "lon": 18.9523269
+    },
+    {
+      "id": "fb-979100628417067",
+      "title": "Sajkodi nádas SUP túra",
+      "organizerId": "supshop.hu",
+      "organizerName": "SUPshop.hu",
+      "organizerUrl": "https://www.facebook.com/supshop.hu",
+      "dateISO": "2026-06-07",
+      "timeText": "10:00",
+      "endDateISO": null,
+      "endTimeText": "15:00",
+      "rawWhen": "2026. június 7., vasárnap, 10:00–15:00 CEST",
+      "location": "Sajkodi strand, Tihany 8237, Magyarország",
+      "url": "https://www.facebook.com/events/979100628417067/",
+      "source": "facebook",
+      "lat": 46.9086302,
+      "lon": 17.849548
     },
     {
       "id": "fb-2574129439610280",
@@ -4504,6 +4602,21 @@
       "source": "facebook"
     },
     {
+      "id": "fb-1266129549045371",
+      "title": "SUPshop XMAS PARTY 2026",
+      "organizerId": "supshop.hu",
+      "organizerName": "SUPshop.hu",
+      "organizerUrl": "https://www.facebook.com/supshop.hu",
+      "dateISO": "2026-12-11",
+      "timeText": "17:00",
+      "endDateISO": null,
+      "endTimeText": "22:00",
+      "rawWhen": "2026. december 11., péntek, 17:00–22:00 CET",
+      "location": "A nyári napsütést lassan fel… Továbbiak",
+      "url": "https://www.facebook.com/events/1266129549045371/",
+      "source": "facebook"
+    },
+    {
       "id": "fb-1081044484530979",
       "title": "Hévíz-patak tündérrózsák - evezés 20 fokos meleg vízen",
       "organizerId": "eventus-vizitura",
@@ -4593,11 +4706,11 @@
       "lat": 47.5723278,
       "lon": 19.0651217,
       "weather": {
-        "tempMax": 8.6,
-        "tempMin": 5.1,
+        "tempMax": 8.9,
+        "tempMin": 5.7,
         "precipProbability": 100,
         "windSpeed": 20.2,
-        "windDirection": 186
+        "windDirection": 180
       }
     },
     {
@@ -4618,10 +4731,10 @@
       "lon": 19.00569,
       "weather": {
         "tempMax": 8.4,
-        "tempMin": 1.6,
-        "precipProbability": 63,
-        "windSpeed": 22.8,
-        "windDirection": 181
+        "tempMin": 3,
+        "precipProbability": 100,
+        "windSpeed": 23,
+        "windDirection": 209
       }
     },
     {
@@ -4641,11 +4754,11 @@
       "lat": 47.6266546,
       "lon": 19.0766669,
       "weather": {
-        "tempMax": 7.7,
+        "tempMax": 6.8,
         "tempMin": 1.4,
-        "precipProbability": 73,
-        "windSpeed": 24.8,
-        "windDirection": 181
+        "precipProbability": 96,
+        "windSpeed": 27.7,
+        "windDirection": 178
       }
     },
     {
